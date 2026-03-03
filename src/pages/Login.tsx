@@ -92,9 +92,12 @@ const Login = () => {
             <Link to="/organizer" className="flex-1">
               <Button variant="outline" size="sm" className="w-full rounded-xl text-xs">منظم</Button>
             </Link>
-            <Link to="/admin" className="flex-1">
+            <a
+              href="https://id-preview--098e2d56-9319-4519-a88d-1e0957329911.lovable.app/?__lovable_token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiUEViaXFkdHFoR1NPdzJxN1ZFeHFBRDNyeWZwMSIsInByb2plY3RfaWQiOiIwOThlMmQ1Ni05MzE5LTQ1MTktYTg4ZC0xZTA5NTczMjk5MTEiLCJhY2Nlc3NfdHlwZSI6InByb2plY3QiLCJpc3MiOiJsb3ZhYmxlLWFwaSIsInN1YiI6IjA5OGUyZDU2LTkzMTktNDUxOS1hODhkLTFlMDk1NzMyOTkxMSIsImF1ZCI6WyJsb3ZhYmxlLWFwcCJdLCJleHAiOjE3NzI3NzEyOTYsIm5iZiI6MTc3MjE2NjQ5NiwiaWF0IjoxNzcyMTY2NDk2fQ.d9jd74jWDpry3s5Hl6A2C4h-nREppSLthvJkUcH0Cwy_4EB0OCG6kk01_omGB-v9uCz4eZi-y-BuHKP7fgFI3xdAB2didHgiS9dGfNKbAsSJGE4SRhdYf4hejy7LWP20IpojYyorZ0Q79GL7d-Tv3QEXnx4Rp0Z268wWdExdrMU0JEoxDfl0208M5oLbnN0c7T9-TXFbLBxeaZoHQvPB5Bqr4dnuvg1XMutwbWfax3gSfQuFwTCRk8FxH5Iuw-YSz40DTHeM_aVxgmbeHyyaVeGehSa7E-FLFiMwQihm2Xrm_8iz5sKktUhjzPzDXX_rg4pRcayaz5YaX99p3m2iGk6zfSY2w1POC6qMigJLacGZOzEsZyLdLWax66FhZMyuyRnGNUPm8NckKtwb4qS7RSwVv-m1qc7tbPuxsDQIC-j0xAgKfmSVZQD137MKq49RV1da3BlJ5x8vYt2uaKKWWV1Po1kASTrgEdcHji4HSgxznH10tBrv6wunnMDdxyXoTWok3XeseXCg3TN5SW3_ZJVc4xIyxA_4cyk6mfWioSy_OEm3ssia3aHC5EVpl18fCk7_Wdc3LhbRtD0OiOJbk6tlc1n0tdRP8tLTkgeanYJE7bLNNRRkgScpjAKi_UmabSe1JIPBwzoJw8Hr1OFhS6MtvU5WbXhdgzRJk-ermno"
+              className="flex-1"
+            >
               <Button variant="outline" size="sm" className="w-full rounded-xl text-xs">مشرف</Button>
-            </Link>
+            </a>
           </div>
         </div>
       </div>
